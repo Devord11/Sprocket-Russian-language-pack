@@ -6,7 +6,7 @@
 | Компонент | Версия | Лицензия* | Источник |
 |---|---|---|---|
 | BepInEx (Unity IL2CPP, win-x64) | 6.0.0-be.788 | LGPL-2.1 | https://github.com/BepInEx/BepInEx |
-| XUnity.AutoTranslator (+ ResourceRedirector) | 5.6.4 | MIT | https://github.com/bbepis/XUnity.AutoTranslator |
+| XUnity.AutoTranslator (только ядро, без `Translators/`) + ResourceRedirector | 5.6.4 | MIT | https://github.com/bbepis/XUnity.AutoTranslator |
 | Il2CppInterop.Runtime (исправленная сборка) | 1.5.3 | LGPL-3.0 | https://github.com/BepInEx/Il2CppInterop |
 | Unity base libraries | 6000.3.21 | — | https://unity.bepinex.dev/libraries/6000.3.21.zip |
 
@@ -15,6 +15,13 @@
 
 Контрольные суммы SHA-256 исходных архивов, из которых собирается релиз,
 записаны в `tools/build_release.py`.
+
+## Онлайн-переводчики
+
+Из XUnity.AutoTranslator в релизе оставлено только ядро для офлайн-перевода по словарю
+`main.txt`. Модули онлайн-переводчиков (папка `Translators/`: Google, Bing, DeepL, Yandex,
+Baidu и др.) в архив не включаются, настройки `Endpoint` в конфигурации пусты:
+в интернет ничего не отправляется.
 
 ## Исправленный Il2CppInterop.Runtime.dll
 

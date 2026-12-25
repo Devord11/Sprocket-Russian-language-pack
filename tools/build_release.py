@@ -39,6 +39,8 @@ SOURCES = {
     ),
 }
 SKIP = {"BepInEx/plugins/README (AutoTranslator).md"}
+# В релиз идёт только офлайн-перевод по словарю: онлайн-движки XUnity не включаем.
+ONLINE_TRANSLATORS_PREFIX = "BepInEx/plugins/XUnity.AutoTranslator/Translators/"
 
 
 def sha256(path: Path) -> str:
@@ -105,7 +107,7 @@ def main():
                 continue
             with zipfile.ZipFile(src_path) as src:
                 for info in src.infolist():
-                    if info.is_dir() or info.filename in SKIP:
+                    if info.is_dir() or info.filename in SKIP or info.filename.startswith(ONLINE_TRANSLATORS_PREFIX):
                         continue
                     put(info.filename, src.read(info))
 
