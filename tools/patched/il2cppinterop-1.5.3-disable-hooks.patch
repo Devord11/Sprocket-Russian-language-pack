@@ -1,0 +1,24 @@
+Il2CppInterop 1.5.3 — патч для Sprocket (Unity 6000.3)
+======================================================
+
+Штатная сборка Il2CppInterop.Runtime 1.5.3 падает при запуске игры на хуках
+GetFieldDefaultValueHook и MetadataCache_GetTypeInfoFromTypeDefinitionIndex_Hook.
+Патч закомментирует их установку в Il2CppInterop.Runtime/Injection/InjectorHelpers.cs.
+
+Исходники: https://github.com/BepInEx/Il2CppInterop/releases/tag/1.5.3 (коммит dbda1cb "Bump version").
+Сборка: dotnet build Il2CppInterop.Runtime -c Release (net6.0), полученный
+Il2CppInterop.Runtime.dll кладётся в BepInEx/core/Il2CppInterop.Runtime.dll.
+
+--- a/Il2CppInterop.Runtime/Injection/InjectorHelpers.cs
++++ b/Il2CppInterop.Runtime/Injection/InjectorHelpers.cs
+@@ -75,8 +75,8 @@ namespace Il2CppInterop.Runtime.Injection
+                 GenericMethodGetMethodHook_Unity6.ApplyHook();
+             else
+                 GenericMethodGetMethodHook.ApplyHook();
+-            GetTypeInfoFromTypeDefinitionIndexHook.ApplyHook();
+-            GetFieldDefaultValueHook.ApplyHook();
++            // SPROCKET_WORKAROUND: GetTypeInfoFromTypeDefinitionIndexHook.ApplyHook(); // skipped
++            // SPROCKET_WORKAROUND: GetFieldDefaultValueHook.ApplyHook(); // skipped
+             ClassInit ??= FindClassInit();
+             FromIl2CppTypeHook.ApplyHook();
+             FromNameHook.ApplyHook();

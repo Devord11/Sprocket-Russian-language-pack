@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ScenarioDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Поля</Name>
+  <Description>Возглавьте прорыв вражеского фронта в дальнобойном бою.</Description>
+  <Objectives>
+    <string>Прорвите фронт</string>
+  </Objectives>
+  <FailConditions>
+    <string>Потеряны все машины</string>
+  </FailConditions>
+  <Tags>
+    <string>Midwar</string>
+  </Tags>
+</ScenarioDefinition>

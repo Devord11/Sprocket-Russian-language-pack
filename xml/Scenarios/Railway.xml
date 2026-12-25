@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ScenarioDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Железная дорога</Name>
+  <Description>Вступите в бой со смешанными силами противника на поле боя, рассечённом железной дорогой.</Description>
+  <Objectives>
+    <string>Обездвижьте всех противников</string>
+  </Objectives>
+  <FailConditions>
+    <string>Потеряны все машины</string>
+  </FailConditions>
+  <Tags>
+    <string>Earlywar</string>
+  </Tags>
+</ScenarioDefinition>

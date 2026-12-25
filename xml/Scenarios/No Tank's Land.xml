@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ScenarioDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Ничейная земля</Name>
+  <Description>Прервите позиционный тупик, пересекая опасную, изрытую боями местность под огнём противника.</Description>
+  <Objectives>
+    <string>Пересеките нейтральную полосу</string>
+  </Objectives>
+  <FailConditions>
+    <string>Потеряны все машины</string>
+  </FailConditions>
+  <Tags>
+    <string>WWI</string>
+  </Tags>
+</ScenarioDefinition>

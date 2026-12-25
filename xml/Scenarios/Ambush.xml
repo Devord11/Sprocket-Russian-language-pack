@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<ScenarioDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Засада</Name>
+  <Description>Попытайтесь выжить под атакой со всех сторон в Альпах.</Description>
+  <Objectives>
+    <string>Обездвижьте всех противников</string>
+    <string>Доберитесь до точки эвакуации</string>
+  </Objectives>
+  <FailConditions>
+    <string>Потеряны все машины</string>
+  </FailConditions>
+  <Tags>
+    <string>Interwar</string>
+  </Tags>
+</ScenarioDefinition>

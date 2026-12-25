@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ScenarioDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Дюны</Name>
+  <Description>Устройте засаду на вражескую колонну сопровождения сверхтяжёлых танков на холмистой песчаной местности.</Description>
+  <Objectives>
+    <string>Обездвижьте 75% колонны</string>
+  </Objectives>
+  <FailConditions>
+    <string>Потеряны все машины</string>
+  </FailConditions>
+  <Tags>
+    <string>Interwar</string>
+  </Tags>
+</ScenarioDefinition>

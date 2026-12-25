@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ScenarioDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Тихая граница</Name>
+  <Description>Пересеките укреплённую границу под покровом ночи.</Description>
+  <Objectives>
+    <string>Пересеките границу тремя машинами</string>
+  </Objectives>
+  <FailConditions>
+    <string>Потеряны все машины</string>
+  </FailConditions>
+  <Tags>
+    <string>Earlywar</string>
+  </Tags>
+</ScenarioDefinition>

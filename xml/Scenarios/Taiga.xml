@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ScenarioDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Тайга</Name>
+  <Description>Пройдите в одиночку через заснеженный лес, где спрятаны хорошо замаскированные противотанковые орудия.</Description>
+  <Objectives>
+    <string>Войдите на вражескую территорию</string>
+  </Objectives>
+  <FailConditions>
+    <string>Машина обездвижена</string>
+  </FailConditions>
+  <Tags>
+    <string>Latewar</string>
+  </Tags>
+</ScenarioDefinition>
