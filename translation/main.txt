@@ -19,6 +19,7 @@
 <alpha\=#88>Toggle Overlay</color> (Г)=<alpha\=#88>Переключить оверлей</color> (Г)
 <alpha\=#88>Vertical Move</color> (RMB/LMB)=<alpha\=#88>Вертикальное перемещение</color> (ПКМ/ЛКМ)
 <alpha\=#88>Zoom</color> (Scroll Wheel)=<alpha\=#88>Приближение</color> (Колесо мыши)
+<b>Immobilized</b>. Hold J to abandon the vehicle.=<b>Обездвижено</b>. Удерживайте J, чтобы покинуть машину.
 <b>Immobilized</b>. Hold О to abandon the vehicle.=<b>Обездвижено</b>. Удерживайте О, чтобы покинуть машину.
 <color\=green>[Commander]\n+50% role switch speed\n-0.5s reload time\nImproved AI vision\nAI stop and fire ability=<color\=green>[Командир]\n+50% к скорости смены роли\n-0,5 с ко времени перезарядки\nУлучшенное зрение ИИ\nИИ может останавливаться и стрелять
 <color\=red>Steps too high! Shifting from the affected gears will be impossible or very difficult. Reduce gear step size.</color>=<color\=red>Слишком большой шаг передач! Переключение затронутых передач будет невозможно или очень затруднено. Уменьшите шаг передач.</color>
@@ -130,6 +131,7 @@ Create Hole=Создать отверстие
 Create a copy of everything selected.=Создайте копию всего выбранного.
 Create a face between 2 selected edges.=Создать грань между двумя выбранными рёбрами.
 Create a face between 3 or 4 selected points.=Создайте грань между 3 или 4 выбранными точками.
+Create a face with a hole between 3 or more selected points.=Создать грань с отверстием между 3 или более выбранными точками.
 Create a hole in the selected face.=Создать отверстие в выбранной грани.
 Create a new, blank design.=Создать новый пустой проект.
 Crew=Экипаж
@@ -150,6 +152,7 @@ Damper=Демпфер
 Decals=Декали
 DecreaseGunConvergance=Уменьшить сведение
 Default=По умолчанию
+Default snapping (Ctrl+D)=Привязка по умолчанию (Ctrl+D)
 Default snapping (Ctrl+В)=Привязка по умолчанию (Ctrl+В)
 Defeat=Поражение
 Defence=Оборона
@@ -278,6 +281,7 @@ Hull=Корпус
 Idle=Холостой ход
 Idler=Ленивец
 Ignition=Зажигание
+Incline threshold=Порог наклона
 IncreaseGunConvergance=Увеличить сведение
 Inertia=Инерция
 Info=Информация
@@ -294,6 +298,7 @@ JU-76 Salamander=Ю-76 Саламандра
 Junction=Перекрёсток
 LMB=ЛКМ
 Label=Подпись
+LateralConstraint(X) VerticalConstraint(Z) LongitudinalConstraint(Y) =Боковое ограничение(X) Вертикальное ограничение(Z) Продольное ограничение(Y) 
 Latewar=Поздняя война
 Laying Drive=Привод наведения
 Laying Drive [Gun Layer]=Привод наведения [Наводчик орудия]
@@ -308,16 +313,21 @@ Left arm: Driver\nRight arm: Driver\nLeft leg: Driver\nRight leg: Driver\nEyes: 
 Left arm: Gun Layer\nRight arm: <color\=red>Gun Layer (Too far)</color>\nLeft leg: Gunner\nRight leg: None\nEyes: Gunner=Левая рука: Наводчик орудия\nПравая рука: <color\=red>Наводчик орудия (слишком далеко)</color>\nЛевая нога: Наводчик\nПравая нога: Нет\nГлаза: Наводчик
 Left arm: Gun Layer\nRight arm: Gun Layer\nLeft leg: <color\=red>Gunner (Missing gunner sight)</color>\nRight leg: None\nEyes: <color\=red>Gunner (Missing gunner sight)</color>=Левая рука: Наводчик орудия\nПравая рука: Наводчик орудия\nЛевая нога: <color\=red>Наводчик (Нет прицела наводчика)</color>\nПравая нога: Нет\nГлаза: <color\=red>Наводчик (Нет прицела наводчика)</color>
 Left arm: Gun Layer\nRight arm: Gun Layer\nLeft leg: Gunner\nRight leg: None\nEyes: Gunner=Левая рука: Наводчик орудия\nПравая рука: Наводчик орудия\nЛевая нога: Наводчик\nПравая нога: Нет\nГлаза: Наводчик
+Left arm: Gun Layer\nRight arm: Gun Layer\nLeft leg: None\nRight leg: None\nEyes: None=Левая рука: Наводчик орудия\nПравая рука: Наводчик орудия\nЛевая нога: Нет\nПравая нога: Нет\nГлаза: Нет
 Left arm: Gun Layer\nRight arm: None\nLeft leg: <color\=red>Gunner (Missing gunner sight)</color>\nRight leg: None\nEyes: <color\=red>Gunner (Missing gunner sight)</color>=Левая рука: Наводчик орудия\nПравая рука: Нет\nЛевая нога: <color\=red>Наводчик (Нет прицела наводчика)</color>\nПравая нога: Нет\nГлаза: <color\=red>Наводчик (Нет прицела наводчика)</color>
+Left arm: Gun Layer\nRight arm: None\nLeft leg: None\nRight leg: None\nEyes: None=Левая рука: Наводчик орудия\nПравая рука: Нет\nЛевая нога: Нет\nПравая нога: Нет\nГлаза: Нет
 Left arm: Loader\nRight arm: Loader\nLeft leg: Loader\nRight leg: Loader\nEyes: Loader=Левая рука: Заряжающий\nПравая рука: Заряжающий\nЛевая нога: Заряжающий\nПравая нога: Заряжающий\nГлаза: Заряжающий
 Left arm: Loader\nRight arm: Loader\nLeft leg: Loader\nRight leg: Loader\nEyes: Loader, Commander=Левая рука: Заряжающий\nПравая рука: Заряжающий\nЛевая нога: Заряжающий\nПравая нога: Заряжающий\nГлаза: Заряжающий, Командир
 Left arm: None\nRight arm: None\nLeft leg: <color\=red>Gunner (Missing gunner sight)</color>\nRight leg: None\nEyes: <color\=red>Gunner (Missing gunner sight)</color>=Левая рука: Нет\nПравая рука: Нет\nЛевая нога: <color\=red>Наводчик (Нет прицела наводчика)</color>\nПравая нога: Нет\nГлаза: <color\=red>Наводчик (Нет прицела наводчика)</color>
 Left arm: None\nRight arm: None\nLeft leg: None\nRight leg: None\nEyes: <color\=red>Commander (Too far)</color>=Левая рука: Нет\nПравая рука: Нет\nЛевая нога: Нет\nПравая нога: Нет\nГлаза: <color\=red>Командир (слишком далеко)</color>
 Left arm: None\nRight arm: None\nLeft leg: None\nRight leg: None\nEyes: Commander=Левая рука: Нет\nПравая рука: Нет\nЛевая нога: Нет\nПравая нога: Нет\nГлаза: Командир
 Left arm: None\nRight arm: None\nLeft leg: None\nRight leg: None\nEyes: None=Левая рука: Нет\nПравая рука: Нет\nЛевая нога: Нет\nПравая нога: Нет\nГлаза: Нет
+Left elbow overextended=Левый локоть переразогнут
 Left foot too high=Левая нога слишком высоко
+Left foot too high\nLeft shoulder angle impossible=Левая нога слишком высоко\nУгол левого плеча невозможен
 Left foot too high\nLeft shoulder angle impossible\nRight shoulder angle impossible=Левая нога слишком высоко\nУгол левого плеча невозможен\nУгол правого плеча невозможен
 Left foot too high\nRight foot too high=Левая нога слишком высоко\nПравая нога слишком высоко
+Left foot too high\nRight foot too high\nLeft elbow overextended=Левая нога слишком высоко\nПравая нога слишком высоко\nЛевый локоть переразогнут
 Left foot too high\nRight foot too high\nLeft shoulder angle impossible=Левая нога слишком высоко\nПравая нога слишком высоко\nУгол левого плеча невозможен
 Left foot too high\nRight foot too high\nLeft shoulder angle impossible\nRight shoulder angle impossible=Левая нога слишком высоко\nПравая нога слишком высоко\nУгол левого плеча невозможен\nУгол правого плеча невозможен
 Left foot too high\nRight foot too high\nRight shoulder angle impossible=Левая нога слишком высоко\nПравая нога слишком высоко\nУгол правого плеча невозможен
@@ -368,6 +378,7 @@ Max speed=Максимальная скорость
 Max vehicle effects=Макс. эффекты техники
 Maximum Performance=Максимальная производительность
 Maximum Quality=Максимальное качество
+Maximum force=Максимальная сила
 Medium=Средний
 Medium Quality=Среднее качество
 Merge=Объединить
@@ -388,6 +399,7 @@ Motors=Моторы
 Mount=Крепление
 Mounts=Крепления
 Move=Переместить
+Move (W)=Переместить (W)
 Move (Ц)=Переместить (Ц)
 Move Speed=Скорость движения
 Moved mass=Перемещенная масса
@@ -483,6 +495,7 @@ Rear Facing=Направление назад
 Recoil=Отдача
 Recoil Segments=Сегменты отката
 Redo=Повторить
+Redo (Control+Y)=Повторить (Ctrl+Y)
 Redo (Control+Н)=Повторить (Ctrl+Н)
 Reflections (SSR)=Отражения (SSR)
 Reload=Перезарядка
@@ -491,6 +504,7 @@ Rename=Переименовать
 Renault FT-17=Рено ФТ-17
 Replay (SPACE)=Повтор (ПРОБЕЛ)
 Reset=Сброс
+Resize (Q)=Размер (Q)
 Resize (Й)=Размер (Й)
 Resolution=Разрешение
 Restart=Перезапустить
@@ -499,11 +513,13 @@ Retry=Повторить
 Retry (SPACE)=Повторить (ПРОБЕЛ)
 Reverse=Задний ход
 Right=Правый
+Right elbow overextended=Правый локоть переразогнут
 Right foot too high=Правая нога слишком высоко
 Rivets=Заклепки
 Rollers enabled=Ролики включены
 Roof=Крыша
 Rotate=Поворот
+Rotate (D)=Вращение (D)
 Roughness=Шероховатость
 Rounds=Запасы снарядов
 SCENARIOS=СЦЕНАРИИ
@@ -562,12 +578,14 @@ Speed Limit=Ограничение скорости
 Speed in Mph=Скорость в милях в час
 SpeedBoost=Ускорение
 Split=Разделить
+Split the strip of faces connected to the selected edge in half.=Разделить пополам полосу граней, соединённых с выбранным ребром.
 Sponson Angle=Угол спонсона
 Sponsons=Спонсоны
 Spring=Пружина
 Sprockets=Звёздочки
 Stalin=Сталин
 Start Thickness=Начальная толщина
+Start in 2nd=Старт со 2-й передачи
 Starter blueprints=Стартовые чертежи
 Static Segments=Статические сегменты
 Static crosshair=Статическое перекрестие
@@ -584,6 +602,7 @@ Suspension=Подвеска
 Suspensions=Подвески
 Swap Stance=Сменить позицию
 Switch attacking/defending stances.=Переключить атакующую/защитную позицию.
+Symmetry (X)=Симметрия (X)
 Symmetry (Ч)=Симметрия (Ч)
 Sync=Синхронизировать
 Sync to chassis=Синхронизация с шасси
@@ -624,6 +643,7 @@ Tracks=Гусеницы
 Trail Quality=Качество следов
 Translate=Перемещать
 Transmission=Трансмиссия
+Transmissions keep the engine from running too slowly or too quickly by adjusting how many times the engine revolves each time the sprocket revolves.=Трансмиссии не дают двигателю работать слишком медленно или слишком быстро, регулируя число оборотов двигателя за один оборот звёздочки.
 Traverse Motor [Gun Layer]=Мотор поворота башни [Наводчик орудия]
 Turret=Башня
 Turret Basket=Корзина башни
@@ -636,6 +656,7 @@ UI=Интерфейс
 Ultra=Ультра
 Ultra Performance=Ультра производительность
 Undo=Отменить
+Undo (Control+Z)=Отменить (Ctrl+Z)
 Undo (Control+Я)=Отменить (Ctrl+Я)
 Uniform=Равномерно
 Unity Diagnostics=Диагностика Unity
@@ -672,6 +693,7 @@ Very High=Очень высокий
 Very Low=Очень низкий
 Very fast=Очень быстро
 Victory=Победа
+Viewport=Смотровой прибор
 Viewport missing=Нет смотрового прибора
 Viewports=Смотровые приборы
 Vignette=Виньетка
@@ -774,6 +796,7 @@ r:^Pre-0\\.2 design detected\\. Attempting to convert it to ([\\d.]+)\\.\\.\\.\\
 r:^Backup created at '(.+)'\\.\\z=Резервная копия создана: «$1».
 r:^Commander role over-assigned \\((\\d+)/(\\d+)\\)\\z=Роль командира назначена сверх лимита ($1/$2)
 r:^\\(<color\=#FFD281>([\\d.]+)</color>/([\\d.]+)/([\\d.]+)\\)mm ([\\d.,]+)<sup>o</sup>\\n<color\=#C0C0C0ff>\\(Effective/Line-of-sight/Raw\\)\\n\\z=(<color\=#FFD281>$1</color>/$2/$3)мм $4<sup>о</sup>\n<color\=#C0C0C0ff>(Эффективная/Линия видимости/Исходная)\n
+r:^<b>Selected</b> firegroup (\\d+)\\z=<b>Выбрана</b> огневая группа $1
 
 // ===== Защитные правила: не переводить (русский текст, буквы) =====
 r:^&lt;b&gt;Эффекты: даёт топливо, не занимая места внутри\\. Если бак сбит с машины, это топливо теряется\\.&lt;/b&gt;\\z=&lt;b&gt;Эффекты: даёт топливо, не занимая места внутри. Если бак сбит с машины, это топливо теряется.&lt;/b&gt;
@@ -1175,4 +1198,11 @@ r:^Япония\\z=Япония
 r:^Ящик\\z=Ящик
 r:^Ящик для укладки КВ-1\\z=Ящик для укладки КВ-1
 r:^Ящик для укладки, который можно быстро прикрутить к машине и снять\\.\\z=Ящик для укладки, который можно быстро прикрутить к машине и снять.
+r:^Sherman\\z=Sherman
+r:^Carro Armato LSS\\z=Carro Armato LSS
+r:^VVSS\\z=VVSS
+r:^Type-1\\z=Type-1
+r:^Люк-заглушка водителя \\[Commander\\]\\z=Люк-заглушка водителя [Commander]
+r:^Листовая рессорная подвеска итальянского Carro Armato\\.\\n<color\=green>\\+Не занимает места</color>\\n<color\=red>-Тяжёлая\\z=Листовая рессорная подвеска итальянского Carro Armato.\n<color\=green>+Не занимает места</color>\n<color\=red>-Тяжёлая
+r:^Вертикальная пружинная подвеска \\(vertical volute spring suspension\\)\\. Чаще всего известна по ранним американским M4 Sherman\\.\\n<color\=green>\\+Не занимает места</color>\\n<color\=red>-Тяжёлая\\z=Вертикальная пружинная подвеска (vertical volute spring suspension). Чаще всего известна по ранним американским M4 Sherman.\n<color\=green>+Не занимает места</color>\n<color\=red>-Тяжёлая
 
